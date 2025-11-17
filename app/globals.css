@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: theme('colors.background');
+}
+
+body {
+  font-family: theme('fontFamily.sans');
+  background: radial-gradient(circle at top left, rgba(99, 102, 241, 0.12), transparent 55%),
+    radial-gradient(circle at top right, rgba(249, 115, 22, 0.12), transparent 45%),
+    #0f172a;
+  color: theme('colors.primary.foreground');
+}
+
+main {
+  min-height: 100vh;
+}
+
+.section-container {
+  @apply w-full max-w-6xl px-6 mx-auto;
+}
+
+.section-title {
+  @apply text-3xl md:text-5xl font-display font-semibold text-white text-center;
+}
+
+.section-subtitle {
+  @apply mt-4 text-lg md:text-xl text-slate-300 text-center max-w-2xl mx-auto;
+}
+
+a {
+  @apply text-primary;
+}
+
+.gradient-border {
+  position: relative;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.4), rgba(59, 130, 246, 0.35));
+  border-radius: 1.5rem;
+  padding: 1px;
+}
+
+.gradient-border > div {
+  border-radius: 1.5rem;
+  background-color: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(24px);
+}
+
+div[data-glow='true'] {
+  box-shadow: 0 0 60px rgba(99, 102, 241, 0.45);
+}
+
+.card-grid {
+  @apply grid gap-6 md:grid-cols-2 xl:grid-cols-3;
+}
+
+.cta-button {
+  @apply inline-flex items-center justify-center gap-3 rounded-full bg-secondary px-8 py-4 text-lg font-semibold text-white shadow-glow transition hover:scale-[1.02] hover:shadow-xl;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full bg-slate-900/70 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-slate-200;
+}
